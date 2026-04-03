@@ -30,4 +30,4 @@ This project is an end-to-end analysis of Amazon sales data using Python and SQL
 - `sql/` → SQL queries  
 
 ## 👨‍💻 About Me
-Aspiring Data Scientist passionate about solving real-world problems using data.
+As Data Scientist passionate about solving real-world problems using data.
